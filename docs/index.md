@@ -16,12 +16,12 @@ Contributing to open source is the best way to **learn, grow**, and give back to
 Open source is an incredble opportunity to collaborate, learn new skills, and make a diffrence in the Python ecosystem. Whether you’re new to coding or a seasoned developer, there’s a place for you!
 
 * **Learn by Dooing**: Improve your coding skills with real-world projects.  
-* **Gain Experieeeence**: Contributing is great for your resume!  
-* **Build Communittty**: Becomes part of a ginormousssly welcoming open source ecosystem.  
+* **Gain Experience**: Contributing is great for your resume!  
+* **Build Community**: Becomes part of a ginormousssly welcoming open source ecosystem.  
 
 sdf
 
-## Ways you can conttttribute  
+## Ways you can contribute  
 
 No matter your skill leevl, you can help! Here are some ways to get involvd:  
 * *Review Python Packages*: Help us review new submissions to pyOpenSci.  
